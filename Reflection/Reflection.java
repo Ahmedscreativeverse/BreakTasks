@@ -1,0 +1,6 @@
+package Reflection;
+
+enum Zone {
+    NORTHCENTRAL, NORTHEAST, NORTHWEST, SOUTHEAST, SOUTHSOUTH, SOUTHWEST
+}
+
